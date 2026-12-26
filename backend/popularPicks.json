@@ -37,7 +37,7 @@
         "price": 110,
         "unit": "Kg",
         "category": "fruits",
-        "image_url": "images/Grapes.webp"
+        "image_url": "images/Grapes.png"
     },
     {
         "id": "kiwi",
@@ -125,7 +125,7 @@
         "price": 30,
         "unit": "bunch",
         "category": "vegetables",
-        "image_url": "/image/PalakLeaves.webp"
+        "image_url": "/images/PalakLeaves.webp"
     },
     {
         "id": "coriander",
@@ -133,6 +133,6 @@
         "price": 20,
         "unit": "bunch",
         "category": "vegetables",
-        "image_url": "/image/CorianderLeaves.webp"
+        "image_url": "/images/CorianderLeaves.webp"
     }
 ]
