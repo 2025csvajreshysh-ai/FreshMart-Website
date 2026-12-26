@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FreshMart brings farm-fresh groceries and everyday essentials to your door.">
+    <title>FreshMart | Fresh groceries, delivered</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/frontend/style.css">
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+            <a class="navbar-brand" href="#home">Fresh<span>Mart</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav"
+                aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-nav">
+                <div class="navbar-nav mx-auto gap-lg-3">
+                    <a class="nav-link" href="#home">Home</a>
+                    <a class="nav-link" href="#categories">Categories</a>
+                    <a class="nav-link" href="#shop">Shop</a>
+                    <a class="nav-link" href="#deals">Deals</a>
+                    <a class="nav-link" href="#about">About us</a>
+                </div>
+                <a class="btn btn-success contact-button" href="#about">Contact us</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-md-6 hero-copy">
+                    <p class="eyebrow">GOOD FOOD, GROWN WITH CARE</p>
+                    <h1>Fresh picks.<br><span>Happy plates.</span></h1>
+                    <p class="hero-description">Farm-fresh fruits, vegetables, and everyday essentials, picked with
+                        care and delivered to your door.</p>
+                    <a class="btn btn-success btn-lg" href="#categories">
+                        Shop fresh today <span>→</span>
+                    </a>
+                    <p class="delivery-note">Freshness you can taste, every day.</p>
+                </div>
+                <div class="col-12 col-md-6 hero-art">
+                    <img src="/images/hero-shopping-img.png" alt="A bag filled with fresh groceries">
+                    <div class="fresh-badge"><span>✦</span> Fresh from the farm</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories section-space" id="categories">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WHAT ARE YOU CRAVING?</p>
+                    <h2>Popular categories</h2>
+                </div>
+                <a class="text-link" href="#categories">Explore all <span>→</span></a>
+            </div>
+            <div class="categories-cards row g-4 text-center">
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card fresh" data-category="fruits">
+                        <img src="/images/Fresh-Fruits.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Fresh Fruits</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card veg" data-category="vegetables">
+                        <img src="/images/veg.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Veggies</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card dairy" data-category="dairy">
+                        <img src="/images/eggs_and.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Dairy & Eggs</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card bakery" data-category="bakery">
+                        <img src="/images/bread_and.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Artisan Bakery</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card grains" data-category="pantry">
+                        <img src="/images/grains_and.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Grains & Pantry</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2 align-items-center">
+                    <div class="category-card cold" data-category="juices">
+                        <img src="/images/cold_ju.png" alt="" height="100%" width="100%">
+                        <p class="my-4">Pressed Juices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FRESH FROM OUR SHELVES</p>
+                    <h2>Popular picks</h2>
+                </div>
+                <a class="text-link" href="#categories">Explore all <span>→</span></a>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="/static/script/app.js" defer></script>
+</body>
+
+</html>
