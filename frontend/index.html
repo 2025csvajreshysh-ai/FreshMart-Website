@@ -8,25 +8,13 @@
     <title>FreshMart | Fresh groceries, delivered</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="/frontend/style.css">
-
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-        integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
-        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
-        crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
-        integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
-        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/frontend/style.css?v=6">
 </head>
 
 <body>
 
     <header class="site-header">
-        <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+        <nav class="px-3 navbar navbar-expand-lg container" aria-label="Main navigation">
             <a class="navbar-brand" href="#home">Fresh<span>Mart</span></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav"
                 aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
@@ -36,15 +24,15 @@
                 <div class="navbar-nav mx-auto gap-lg-3">
                     <a class="nav-link" href="#home">Home</a>
                     <a class="nav-link" href="#categories">Categories</a>
-                    <a class="nav-link" href="#shop">Shop</a>
+                    <a class="nav-link" href="#popular-picks">Shop</a>
                     <a class="nav-link" href="#deals">Todays Deals</a>
                     <a class="nav-link" href="#about">About us</a>
                 </div>
                 <div class="nav-actions">
-                    <a class="btn btn-outline-success cart-nav" href="#popular-picks" aria-label="Cart, 0 kilograms">
+                    <button class="btn btn-outline-success cart-nav" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#cartDrawer" aria-controls="cartDrawer" aria-label="Cart, 0 items">
                         Cart <span id="cart-count" class="cart-count">0</span>
-                    </a>
-                    <a class="btn btn-success contact-button" href="#about">Contact us</a>
+                    </button>
                 </div>
             </div>
         </nav>
@@ -59,13 +47,13 @@
                     <p class="hero-description">Farm-fresh fruits, vegetables, and everyday essentials, picked with
                         care and delivered to your door.</p>
                     <a class="btn btn-success btn-lg" href="#categories">
-                        Shop fresh today <span>→</span>
+                        Shop fresh today <span>&rarr;</span>
                     </a>
                     <p class="delivery-note">Freshness you can taste, every day.</p>
                 </div>
                 <div class="col-12 col-md-6 hero-art">
                     <img src="/images/hero-shopping-img.png" alt="A bag filled with fresh groceries">
-                    <div class="fresh-badge"><span>✦</span> Fresh from the farm</div>
+                    <div class="fresh-badge"><span>&#10022;</span> Fresh from the farm</div>
                 </div>
             </div>
         </div>
@@ -78,96 +66,248 @@
                     <p class="eyebrow">WHAT ARE YOU CRAVING?</p>
                     <h2>Popular categories</h2>
                 </div>
-                <a class="text-link" href="#categories">Explore all <span>→</span></a>
             </div>
-            <div class="categories-cards row g-4 text-center">
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card fresh" data-category="fruits">
-                        <img src="/images/Fresh-Fruits.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Fresh Fruits</p>
+            <div class="categories-cards row g-3 g-md-4 text-center">
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card fresh">
+                        <img src="/images/Fresh-Fruits.png" alt="">
+                        <p>Fresh Fruits</p>
                     </div>
                 </div>
-
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card veg" data-category="vegetables">
-                        <img src="/images/veg.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Veggies</p>
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card veg">
+                        <img src="/images/veg.png" alt="">
+                        <p>Veggies</p>
                     </div>
                 </div>
-
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card dairy" data-category="dairy">
-                        <img src="/images/eggs_and.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Dairy & Eggs</p>
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card dairy">
+                        <img src="/images/eggs_and.png" alt="">
+                        <p>Dairy &amp; Eggs</p>
                     </div>
                 </div>
-
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card bakery" data-category="bakery">
-                        <img src="/images/bread_and.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Artisan Bakery</p>
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card bakery">
+                        <img src="/images/bread_and.png" alt="">
+                        <p>Artisan Bakery</p>
                     </div>
                 </div>
-
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card grains" data-category="pantry">
-                        <img src="/images/grains_and.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Grains & Pantry</p>
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card grains">
+                        <img src="/images/grains_and.png" alt="">
+                        <p>Grains &amp; Pantry</p>
                     </div>
                 </div>
-
-                <div class="col-6 col-lg-2 align-items-center">
-                    <div class="category-card cold" data-category="juices">
-                        <img src="/images/cold_ju.png" alt="" height="100%" width="100%">
-                        <p class="my-4">Pressed Juices</p>
+                <div class="col-6 col-sm-4 col-lg-2 d-flex">
+                    <div class="category-card cold">
+                        <img src="/images/cold_ju.png" alt="">
+                        <p>Pressed Juices</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-
-    <section class="popular-picks" id="popular-picks">
+    <section class="popular-picks section-space" id="popular-picks">
         <div class="container">
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">FRESH FROM OUR SHELVES</p>
-                    <h2>Popular picks</h2>
+                    <h2 id="popularPicksHeading">Popular picks</h2>
                 </div>
-                <a class="text-link" href="#categories">Explore all <span>→</span></a>
+                <a class="text-link show-popular-link is-active" href="#popular-picks" id="showPopularPicks"
+                    aria-current="true">Show popular picks <span>&rarr;</span></a>
             </div>
-            <div class="row" id="popularPicks">
-                <!-- <div class="col-6 col-md-4 col-lg-3">
-                    <div class="card product-card" id="apple">
-                        <div>
-                            <img src="/images/Apples.webp" class="w-100" />
-                        </div>
-                        <div class="d-flex justify-content-between p-3 align-items-center">
-                            <div>
-                                <h5>Apples</h5>
-                                <p>₹150 / kg</p>
-                            </div>
-                            <div>
-                                <div class="cart">
-                                    <button class="btn quantity-decrease" type="button">−</button>
-                                    <span class="quantity-value">1</span>
-                                    <button class="btn quantity-increase" type="button">+</button>
-                                </div>
-                                <div class="">
-                                    <button class="btn btn-success w-100 add-to-cart" type="button">Add to cart</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div> -->
+            <div class="category-filters d-flex flex-wrap gap-2 mb-4" aria-label="Filter products by category">
+                <button class="btn btn-outline-success" type="button" data-category="all" aria-pressed="false">All
+                    products</button>
+                <button class="btn btn-outline-success" type="button" data-category="fruits" aria-pressed="false">Fresh
+                    fruits</button>
+                <button class="btn btn-outline-success" type="button" data-category="vegetables"
+                    aria-pressed="false">Vegetables</button>
+                <button class="btn btn-outline-success" type="button" data-category="dairy" aria-pressed="false">Dairy
+                    &amp; eggs</button>
+                <button class="btn btn-outline-success" type="button" data-category="bakery"
+                    aria-pressed="false">Bakery</button>
+                <button class="btn btn-outline-success" type="button" data-category="pantry" aria-pressed="false">Grains
+                    &amp; pantry</button>
+                <button class="btn btn-outline-success" type="button" data-category="juices"
+                    aria-pressed="false">Pressed juices</button>
+            </div>
+            <div class="row g-3 g-md-4" id="popularPicks">
             </div>
         </div>
     </section>
 
 
+    <section class="today-deals section-space" id="deals">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FRESH SAVINGS</p>
+                    <h2>Today's deals</h2>
+                </div>
+                <span class="deals-subtitle">Limited-time picks from our shelves</span>
+            </div>
+            <div class="row g-3 g-md-4" id="todayDeals">
+            </div>
+        </div>
+    </section>
+
+    <section class="about-us section-space" id="about">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Grown with care, delivered fresh.</p>
+                    <h2>OUR STORY</h2>
+                </div>
+            </div>
+            <div class="row d-flex align-items-center">
+                <div class="col-7">
+                    <div class="about-text">
+                        <p>
+                            We source the finest farm-fresh fruits, vegetables, and everyday essentials
+                            directly from local growers who prioritize natural, sustainable methods.
+                            Every harvest is handpicked, carefully packed,
+                            and delivered straight to your door to guarantee peak flavor and nutrients.
+                        </p>
+                        <div class="list">
+                            <span>100% Farm Direct</span>
+                            <span class="px-3">Same-Day Harvest</span>
+                            <span>Eco-Friendly Packaging</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-5">
+                    <div class="about-img">
+                        <img src="/images/about-img.jpg" class="image w-100" >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer" id="contact">
+        <div class="container">
+            <div class="row g-4 footer-main">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a class="footer-brand" href="#home">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                        </svg>
+                        <span>FreshMart</span>
+                    </a>
+                    <p class="footer-tagline">Freshness you can taste, every day.</p>
+                    <div class="footer-socials" aria-label="Social media">
+                        <a href="#contact" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2a10 10 0 0 0-1.56 19.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.45 2.89h-2.33v6.99A10 10 0 0 0 12 2Z" />
+                            </svg>
+                        </a>
+                        <a href="#contact" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#contact" aria-label="Twitter">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M22 5.92a8.2 8.2 0 0 1-2.36.65 4.1 4.1 0 0 0 1.8-2.27 8.2 8.2 0 0 1-2.6 1 4.1 4.1 0 0 0-7 3.74A11.65 11.65 0 0 1 3.4 4.76a4.1 4.1 0 0 0 1.27 5.47 4.07 4.07 0 0 1-1.86-.51v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.1 4.1 0 0 0 3.83 2.85A8.23 8.23 0 0 1 2 18.43a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.67 0-.18 0-.35-.01-.53A8.35 8.35 0 0 0 22 5.92Z" />
+                            </svg>
+                        </a>
+                        <a href="#contact" aria-label="Pinterest">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 2a10 10 0 0 0-3.64 19.31c-.09-.79-.17-2 .03-2.86l1.2-5.08s-.31-.61-.31-1.52c0-1.42.83-2.49 1.86-2.49.88 0 1.3.66 1.3 1.45 0 .88-.56 2.2-.85 3.42-.24 1.02.51 1.86 1.52 1.86 1.83 0 3.24-1.93 3.24-4.71 0-2.46-1.77-4.18-4.3-4.18-2.93 0-4.65 2.2-4.65 4.47 0 .88.34 1.83.77 2.35a.31.31 0 0 1 .07.3c-.08.33-.25 1.02-.29 1.16-.05.19-.15.23-.35.14-1.31-.61-2.13-2.53-2.13-4.07 0-3.31 2.41-6.35 6.94-6.35 3.64 0 6.47 2.6 6.47 6.06 0 3.62-2.28 6.53-5.45 6.53-1.06 0-2.06-.55-2.4-1.2l-.65 2.49c-.24.91-.88 2.05-1.3 2.75A10 10 0 1 0 12 2Z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-2 offset-lg-1">
+                    <h3 class="footer-heading">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#categories">Fresh Fruits</a></li>
+                        <li><a href="#categories">Veggies</a></li>
+                        <li><a href="#categories">Dairy &amp; Eggs</a></li>
+                        <li><a href="#categories">Artisan Bakery</a></li>
+                        <li><a href="#categories">Grains &amp; Pantry</a></li>
+                        <li><a href="#categories">Pressed Juices</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#popular-picks">Shop</a></li>
+                        <li><a href="#deals">Today's Deals</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                    <h3 class="footer-heading">Stay Fresh</h3>
+                    <p class="footer-newsletter-text">Join our newsletter for fresh deals and seasonal recipes.</p>
+                    <form class="footer-newsletter-form" id="newsletterForm">
+                        <label class="visually-hidden" for="newsletterEmail">Email address</label>
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                    <p class="footer-newsletter-message d-none" id="newsletterMessage" role="status"></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 FreshMart. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#contact">Privacy Policy</a>
+                    <span aria-hidden="true">&middot;</span>
+                    <a href="#contact">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+        <div class="offcanvas-header cart-drawer-header">
+            <div class="d-flex align-items-center gap-2">
+                <h5 class="offcanvas-title mb-0" id="cartDrawerLabel">Your cart</h5>
+                <span class="cart-drawer-count" id="cartDrawerCount">0</span>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+        </div>
+        <div class="offcanvas-body cart-drawer-body">
+            <div id="cartStatusMessage" class="alert alert-success d-none" role="status"></div>
+            <div id="cartItems" class="cart-items"></div>
+            <div id="cartEmptyState" class="cart-empty-state">
+                <p class="mb-3">Your cart is empty. Add fresh picks or today's deals to get started.</p>
+                <a class="btn btn-success" href="#popular-picks" data-bs-dismiss="offcanvas">Browse products</a>
+            </div>
+        </div>
+        <div class="cart-drawer-footer d-none" id="cartFooter">
+            <div class="cart-savings-row d-none" id="cartSavingsRow">
+                <span>You save</span>
+                <span id="cartSavings">₹0</span>
+            </div>
+            <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <div class="cart-drawer-actions">
+                <button type="button" class="btn btn-outline-secondary" id="clearCartBtn">Clear</button>
+                <button type="button" class="btn btn-success flex-grow-1" id="checkoutBtn">Place order</button>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         crossorigin="anonymous"></script>
-    <script src="/frontend/app.js" defer></script>
+    <script src="/frontend/app.js?v=6" defer></script>
 </body>
 
 </html>

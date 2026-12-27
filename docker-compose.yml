@@ -1,0 +1,17 @@
+services:
+  freshmart:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: freshmart
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data/freshmart.db
+      PORT: "8000"
+    volumes:
+      - freshmart_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  freshmart_data:

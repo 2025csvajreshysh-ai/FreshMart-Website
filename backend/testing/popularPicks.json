@@ -112,14 +112,6 @@
         "image_url": "/images/Beans_Hurulikayi.webp"
     },
     {
-        "id": "okra",
-        "name": "Lady's Finger",
-        "price": 50,
-        "unit": "kg",
-        "category": "vegetables",
-        "image_url": "/images/Lady_sFinger_Bhendi.png"
-    },
-    {
         "id": "spinach",
         "name": "Palak Leaves",
         "price": 30,
@@ -129,7 +121,7 @@
     },
     {
         "id": "coriander",
-        "name": "Coriander Leaves",
+        "name": "Coriander<br/>Leaves",
         "price": 20,
         "unit": "bunch",
         "category": "vegetables",
