@@ -736,6 +736,11 @@ h2 {
     color: var(--muted);
 }
 
+.about-text p {
+    font-size: 22px;
+    margin-bottom: 24px;
+}
+
 .site-footer {
     background: var(--deep-green);
     color: rgba(247, 248, 240, 0.86);
